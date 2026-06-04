@@ -1,0 +1,16 @@
+datasets/
+runs/
+*.pt
+*.onnx
+*.pth
+
+
+*_coco.json
+coco_format.json
+
+
+temp_output/
+data/
+models/
+__pycache__/
+*.ipynb_checkpoints
